@@ -4,6 +4,8 @@ Freelancers in Germany guess their hourly rate and then lose a third of it to ta
 
 **Use it online:** [hmsk.life/tools/rate-calculator](https://hmsk.life/tools/rate-calculator/) (runs in your browser, nothing is sent anywhere).
 
+[![Rate Calculator: screenshot](https://hmsk.life/assets/images/tools/rate-calculator.png)](https://hmsk.life/tools/rate-calculator/)
+
 ## What it does
 
 - Working days per Bundesland for 2026 and 2027: weekdays minus statewide public holidays (Easter-based ones computed), minus vacation, sick and training days, then a non-billable share for admin and acquisition.
